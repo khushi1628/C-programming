@@ -1,14 +1,21 @@
-#include<stdio.h>
+# include <stdio.h>
 int main()
 {
-    int m;
-    printf("enter the number");
-    scanf("%d",&m);
-    if(m>0)
-     printf("number is positive");
-     else if (m<0)
-     printf("number is negative");
-     else
-     printf("number is zero");
-     return 0;
+    int n,count=0;
+    printf("enter a number");
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++)
+    if(n%i==0)
+    {
+        count++;
+    }
+     if(count==2)
+       {
+         printf("number is prime");
+        }
+    else
+    {
+         printf ("number is not prime");
+    }
+    return 0;
 }

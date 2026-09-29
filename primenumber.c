@@ -1,21 +1,21 @@
-//WAP to check if a number is prime or not
-#include<stdio.h>
+# include <stdio.h>
 int main()
 {
-    int n,i,flag=0;
-    printf("Enter a positive integer: ");
+    int n,count=0;
+    printf("enter a number");
     scanf("%d",&n);
-    for(i=2;i<=n/2;i++)
+    for(int i=1;i<=n;i++)
+    if(n%i==0)
     {
-        if(n%i==0)
-        {
-            flag=1;
-            break;
-        }
+        count++;
     }
-    if(flag==0)
-        printf("%d is a prime number.",n);
+     if(count==2)
+       {
+         printf("number is prime");
+        }
     else
-        printf("%d is not a prime number.",n);
+    {
+         printf ("number is not prime");
+    }
     return 0;
 }
