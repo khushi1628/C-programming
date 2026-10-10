@@ -1,21 +1,19 @@
-# include <stdio.h>
+//wap to check leap year or not.
+#include <stdio.h>
 int main()
 {
-    int n,count=0;
-    printf("enter a number");
-    scanf("%d",&n);
-    for(int i=1;i<=n;i++)
-    if(n%i==0)
+    int year;
+    printf("Enter a year: ");
+    scanf("%d", &year);
+
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
     {
-        count++;
+        printf("%d is a leap year.\n", year);
     }
-     if(count==2)
-       {
-         printf("number is prime");
-        }
-    else
+     else
     {
-         printf ("number is not prime");
+        printf("%d is not a leap year.\n", year);
     }
+
     return 0;
 }
