@@ -6,7 +6,6 @@
 
     printf("Enter age: ");
     scanf("%d", &age);
-
     if (age < 13)
         printf("Child");
     else if (age < 20)

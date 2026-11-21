@@ -1,19 +1,12 @@
-//wap to check leap year or not.
-#include <stdio.h>
+# include <stdio.h> 
 int main()
 {
-    int year;
-    printf("Enter a year: ");
-    scanf("%d", &year);
-
-    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+    int i=1;
+    do
     {
-        printf("%d is a leap year.\n", year);
+        printf("%d\n, i);
+        i++;
     }
-     else
-    {
-        printf("%d is not a leap year.\n", year);
-    }
-
+    while(i<=10);
     return 0;
-}
+} 
